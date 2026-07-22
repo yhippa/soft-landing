@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5ead8" />
+    <title>Soft Landing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Soft Landing home">
+        <span class="brand-mark">✦</span>
+        soft landing
+      </a>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="Turn ambient sound on">
+        <span class="sound-icon">♪</span><span class="sound-label">sound off</span>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">A SMALL PLACE TO EXHALE</p>
+          <h1>You don’t have to<br /><em>turn it around</em> today.</h1>
+          <p class="intro">You made it here. That counts. Pick what sounds least annoying right now.</p>
+          <div class="mode-picker" role="group" aria-label="Choose what you need">
+            <button class="mode active" data-mode="comfort" type="button"><span>☁</span> comfort</button>
+            <button class="mode" data-mode="distract" type="button"><span>✦</span> distract me</button>
+            <button class="mode" data-mode="nudge" type="button"><span>↗</span> tiny nudge</button>
+          </div>
+        </div>
+
+        <div class="orbit-wrap" aria-hidden="true">
+          <div class="orbit orbit-one"><span>rough days end</span></div>
+          <div class="orbit orbit-two"></div>
+          <div class="sun-face" id="sunFace">
+            <div class="face"><i></i><i></i><b></b></div>
+          </div>
+          <span class="spark s1">✦</span><span class="spark s2">·</span><span class="spark s3">✦</span>
+        </div>
+      </section>
+
+      <section class="care-card" id="careCard" aria-live="polite">
+        <div class="card-number">01</div>
+        <div class="card-content">
+          <p class="card-kicker" id="cardKicker">FOR RIGHT NOW</p>
+          <h2 id="cardTitle">Let your shoulders drop.</h2>
+          <p id="cardBody">Not everything needs your attention this second. The world can hold its own weight for one minute.</p>
+          <button class="primary-button" id="anotherButton" type="button">give me another <span>→</span></button>
+        </div>
+        <div class="doodle" id="doodle">⌁</div>
+      </section>
+
+      <section class="breathing-section">
+        <div class="section-heading">
+          <p class="eyebrow">IF YOU HAVE 30 SECONDS</p>
+          <h2>Breathe with the little moon.</h2>
+          <p>No winning. No streak. Just one slow breath.</p>
+        </div>
+        <div class="breath-player">
+          <button class="breath-orb" id="breathOrb" type="button" aria-label="Start a 30 second breathing exercise">
+            <span class="moon"></span>
+            <span class="breath-label" id="breathLabel">begin</span>
+          </button>
+          <div class="breath-meta">
+            <span id="breathTime">00:30</span>
+            <div class="progress"><i id="breathProgress"></i></div>
+            <button id="skipBreath" type="button">reset</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="note-section">
+        <div class="note-card">
+          <span class="tape"></span>
+          <p class="handwritten" id="noteText">“You are allowed to be a work in progress and a person worthy of tenderness at the exact same time.”</p>
+          <button id="keepNote" type="button">keep this note ♡</button>
+        </div>
+        <div class="note-copy">
+          <p class="eyebrow">A NOTE FOR YOUR POCKET</p>
+          <h2>Some days are for growing.<br />Some are just for getting through.</h2>
+          <p>Both are real days. Both belong to you.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>made for the version of you that showed up anyway</p>
+      <button id="secretButton" type="button" aria-label="A small surprise">✦</button>
+    </footer>
+
+    <div class="toast" id="toast" role="status">saved for later ♡</div>
+    <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
